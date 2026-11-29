@@ -38,6 +38,24 @@
     -moz-osx-font-smoothing: grayscale;
     overflow-x: clip;
   }
+  /* Barra de rolagem da página no verde da marca, sobre trilho escuro */
+  html {
+    scrollbar-color: var(--color-volt) var(--color-ink); /* Firefox / Chrome 121+ */
+  }
+  html::-webkit-scrollbar {
+    width: 10px;
+  }
+  html::-webkit-scrollbar-track {
+    background: var(--color-ink);
+  }
+  html::-webkit-scrollbar-thumb {
+    background: var(--color-volt);
+    border: 2px solid var(--color-ink);
+    border-radius: 999px;
+  }
+  html::-webkit-scrollbar-thumb:hover {
+    background: var(--color-volt-deep);
+  }
   ::selection {
     background: var(--color-volt);
     color: var(--color-ink);
