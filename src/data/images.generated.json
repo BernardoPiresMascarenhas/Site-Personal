@@ -1,0 +1,289 @@
+{
+  "cta-gym": {
+    "width": 1672,
+    "height": 941,
+    "hash": "0affd6e9",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1672
+    ]
+  },
+  "format-online": {
+    "width": 1254,
+    "height": 1254,
+    "hash": "b4f2dfb4",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1254
+    ]
+  },
+  "format-presencial": {
+    "width": 1254,
+    "height": 1254,
+    "hash": "f04ea382",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1254
+    ]
+  },
+  "goal-condicionamento": {
+    "width": 1586,
+    "height": 992,
+    "hash": "b849a708",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1586
+    ]
+  },
+  "goal-gordura": {
+    "width": 1586,
+    "height": 992,
+    "hash": "f66313d5",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1586
+    ]
+  },
+  "goal-massa": {
+    "width": 1586,
+    "height": 992,
+    "hash": "a4fa1a6f",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1586
+    ]
+  },
+  "goal-performance": {
+    "width": 1586,
+    "height": 992,
+    "hash": "3d6f3da4",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1586
+    ]
+  },
+  "hero-barbell": {
+    "width": 5472,
+    "height": 3648,
+    "hash": "ed4a50c4",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1600,
+      1920,
+      2048
+    ]
+  },
+  "hero-mobile-pullup": {
+    "width": 971,
+    "height": 1619,
+    "hash": "5d54f508",
+    "widths": [
+      640,
+      750,
+      828,
+      971
+    ]
+  },
+  "mod-composicao": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "1d60961e",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "mod-condicionamento": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "e5ed6602",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "mod-hipertrofia": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "01281f73",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "mod-performance": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "1ceeb21f",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "move-deadlift": {
+    "width": 1536,
+    "height": 1024,
+    "hash": "cbda7ce7",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1536
+    ]
+  },
+  "move-getup": {
+    "width": 1086,
+    "height": 1448,
+    "hash": "e7682a9d",
+    "widths": [
+      640,
+      750,
+      828,
+      1086
+    ]
+  },
+  "move-heavybag": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "31399d14",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "move-run-blur": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "b1320f2e",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "move-sprint": {
+    "width": 1254,
+    "height": 1254,
+    "hash": "55b467c2",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1254
+    ]
+  },
+  "step-avaliacao": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "623e2a5d",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "step-evolucao": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "3e5badd4",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "step-execucao": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "59269c2e",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "step-planejamento": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "5e5ac470",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  },
+  "texture-dumbbells": {
+    "width": 2172,
+    "height": 724,
+    "hash": "14e84c7d",
+    "widths": [
+      640,
+      750,
+      828,
+      1080,
+      1280,
+      1600,
+      1920,
+      2048
+    ]
+  },
+  "trainer-kettlebell": {
+    "width": 1122,
+    "height": 1402,
+    "hash": "766b5bd6",
+    "widths": [
+      640,
+      750,
+      828,
+      1122
+    ]
+  }
+}
